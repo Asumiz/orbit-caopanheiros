@@ -1,2 +1,2 @@
-# CãoPanheiros Pet Shop — protótipo Orbit
-Site com serviços + WhatsApp. Demo interativa cliente/dono/WhatsApp/dashboard/fidelidade. Dados fictícios.
+# CãoPanheiros Pet Shop — protótipo Orbit premium
+Rua Nicolau Maevsky, 396, Jardim Sol Nascente, Jandira/SP · WhatsApp 11 99158-0245 · @caopanheirospetshop (seg–sex 9–18h, sáb 9–16h). Foco: site/catálogo de serviços e lojinha com pedido montado no WhatsApp; estética animal, foto temática e Táxi Dog. Identidade vermelho/amarelo do logo-osso. Fotos ilustrativas Pexels rotuladas; preços/painel fictícios rotulados.
