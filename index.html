@@ -1,37 +1,207 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CãoPanheiros Pet Shop — protótipo Orbit</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui;background:#071a12;color:#fff}header{padding:28px 20px;text-align:center;background:linear-gradient(160deg,#071a12,#4ade8033)}h1{margin:6px 0;font-size:34px}.acc{color:#4ade80}.sub{opacity:.85}.badge{display:inline-block;border:1px solid #4ade80;color:#4ade80;padding:4px 10px;border-radius:99px;font-size:13px}
-nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:14px}button{background:#ffffff14;color:#fff;border:1px solid #ffffff33;padding:10px 14px;border-radius:12px;cursor:pointer}button.on{background:#4ade80;color:#111;font-weight:700}
-main{max-width:760px;margin:auto;padding:0 16px 40px}.card{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:18px;padding:18px;margin:14px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.svc{padding:14px;border:1px solid #4ade8055;border-radius:14px;cursor:pointer}.svc.sel{background:#4ade80;color:#111;font-weight:700}
-input,select,textarea{width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #ffffff33;background:#00000055;color:#fff}.cta{width:100%;background:#4ade80;color:#111;font-weight:800;padding:15px}
-.chat{background:#0b141a;border-radius:16px;padding:14px}.msg{max-width:82%;padding:10px 12px;border-radius:12px;margin:8px 0;background:#1f2c34}.msg.me{margin-left:auto;background:#005c4b}
-.row{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid #ffffff1a;padding:12px 0}.stamp{display:inline-flex;width:38px;height:38px;border:2px dashed #4ade80;border-radius:50%;align-items:center;justify-content:center;margin:3px}.stamp.full{background:#4ade80;color:#111}
-.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.kpi div{background:#ffffff0d;padding:16px;border-radius:14px;text-align:center}.kpi b{font-size:26px;color:#4ade80;display:block}small{opacity:.7}
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CãoPanheiros Pet Shop · Jandira — Estética Animal e Táxi Dog</title>
+<meta name="description" content="CãoPanheiros Pet Shop, Rua Nicolau Maevsky, 396, Jardim Sol Nascente, Jandira. Banho e tosa, estética animal, foto temática e Táxi Dog. Pedido pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d92b20;--yellow:#ffc61a;--cream:#fff7e8;--wood:#7a4a21;--ink:#33241a;--mut:#7c6a5c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Nunito,system-ui;background:var(--cream);color:var(--ink);background-image:radial-gradient(#d92b2012 2px,transparent 2.5px);background-size:34px 34px}
+img{max-width:100%;display:block}h1,h2,h3{font-family:"Baloo 2",cursive}
+.top{position:sticky;top:0;z-index:30;background:#fffdf7f2;backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;box-shadow:0 6px 24px #7a4a2118}
+.bone{background:var(--yellow);border:3px solid var(--ink);border-radius:99px;padding:7px 20px;font-family:"Baloo 2";font-weight:800;font-size:21px;box-shadow:3px 3px 0 var(--ink)}
+.bone b{color:var(--red)}.top nav{display:flex;gap:20px;font-weight:800}.top nav a{text-decoration:none;color:var(--ink)}
+.cartbtn{background:var(--red);color:#fff;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);border-radius:99px;padding:10px 18px;font:inherit;font-weight:900;cursor:pointer}
+.hero{padding:56px 5vw 30px;display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center;max-width:1280px;margin:auto}
+.pilltag{display:inline-block;background:#fff;border:2.5px solid var(--ink);border-radius:99px;padding:6px 14px;font-weight:900;font-size:13px;box-shadow:3px 3px 0 var(--yellow)}
+h1{font-size:clamp(42px,6vw,74px);line-height:1.02;margin:18px 0}h1 .r{color:var(--red)}h1 .u{background:linear-gradient(transparent 62%,var(--yellow) 62%)}
+.lead{font-size:18.5px;color:var(--mut);line-height:1.65;max-width:540px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:99px;padding:15px 26px;font:inherit;font-weight:900;cursor:pointer;text-decoration:none;transition:.15s}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}.btn-red{background:var(--red);color:#fff}.btn-yel{background:var(--yellow);color:var(--ink)}.btn-wht{background:#fff;color:var(--ink)}
+.info{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.info div{background:#fff;border:2.5px solid var(--ink);border-radius:18px;padding:12px 16px;font-size:14px}.info b{display:block;font-family:"Baloo 2";font-size:16px}
+.collage{position:relative}.collage .main{border:4px solid var(--ink);border-radius:34px;box-shadow:10px 10px 0 var(--yellow);height:520px;width:100%;object-fit:cover}
+.collage .mini{position:absolute;left:-34px;bottom:44px;width:210px;height:250px;object-fit:cover;border:4px solid #fff;border-radius:24px;transform:rotate(-5deg);box-shadow:0 22px 44px #0004}
+.sticker{position:absolute;right:18px;top:-18px;background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:50%;width:118px;height:118px;display:grid;place-items:center;text-align:center;font-family:"Baloo 2";font-weight:800;line-height:1.15;transform:rotate(9deg);padding:12px}
+.cap{position:absolute;right:14px;bottom:12px;background:#000a;color:#fff;font-size:11px;padding:4px 9px;border-radius:99px}
+section{padding:70px 5vw;max-width:1280px;margin:auto}
+.sec-h{font-size:clamp(32px,4.5vw,50px);margin:12px 0 6px}.sec-p{color:var(--mut);line-height:1.65;max-width:660px;font-size:17px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0}.fbtn{background:#fff;border:2.5px solid var(--ink);border-radius:99px;padding:10px 18px;font:inherit;font-weight:900;cursor:pointer}.fbtn.on{background:var(--ink);color:var(--yellow)}
+.catalog{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.item{background:#fff;border:3px solid var(--ink);border-radius:26px;overflow:hidden;box-shadow:5px 5px 0 #7a4a2130;display:flex;flex-direction:column}
+.item img{height:180px;width:100%;object-fit:cover}.item .bd{padding:18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.item h3{margin:0;font-size:21px}.item p{margin:0;color:var(--mut);font-size:14.5px;line-height:1.55;flex:1}
+.cat{font-size:11.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}.price{font-family:"Baloo 2";font-size:21px}
+.add{background:var(--yellow);border:2.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);border-radius:99px;padding:9px 16px;font:inherit;font-weight:900;cursor:pointer}
+.shop{display:grid;grid-template-columns:1.55fr .95fr;gap:30px;align-items:start}
+.cart{position:sticky;top:96px;background:#fff;border:3px solid var(--ink);border-radius:28px;box-shadow:7px 7px 0 var(--red);padding:24px}
+.cart h3{margin:0 0 6px;font-size:26px}.cline{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:2px dashed #0002;font-size:15px}
+.qty{display:inline-flex;gap:8px;align-items:center}.qty button{width:27px;height:27px;border-radius:50%;border:2px solid var(--ink);background:var(--cream);font-weight:900;cursor:pointer}
+.total{display:flex;justify-content:space-between;font-family:"Baloo 2";font-size:23px;margin:16px 0}
+input,select{width:100%;padding:13px;border:2.5px solid var(--ink);border-radius:15px;font:inherit;background:var(--cream);margin:5px 0 12px}
+label{font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.05em}
+.empty{color:var(--mut);text-align:center;padding:26px 0;line-height:1.6}
+.ribbon{background:var(--red);color:#fff;border-block:4px solid var(--ink);padding:26px 5vw;display:flex;gap:26px;justify-content:center;flex-wrap:wrap;font-family:"Baloo 2";font-size:19px;text-align:center}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.phone{background:#0b141a;border:4px solid var(--ink);border-radius:34px;padding:16px;max-width:390px;margin:auto;box-shadow:8px 8px 0 var(--yellow)}
+.phone .hd{color:#fff;font-weight:900;padding:4px 8px 14px;display:flex;gap:11px;align-items:center}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--yellow);border:2.5px solid #fff;display:grid;place-items:center;color:var(--red);font-family:"Baloo 2"}
+.chat{background:#e7dfd3;border-radius:20px;padding:16px;min-height:320px;display:flex;flex-direction:column;gap:10px}
+.bub{background:#fff;border-radius:4px 15px 15px 15px;padding:12px 14px;font-size:14.5px;line-height:1.55;max-width:93%;white-space:pre-line}
+.bub.me{background:#d9fdd3;align-self:flex-end;border-radius:15px 4px 15px 15px}.bub small{display:block;text-align:right;color:#888;margin-top:4px}
+.panel{background:#fff;border:3px solid var(--ink);border-radius:30px;box-shadow:8px 8px 0 var(--yellow);padding:28px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:20px 0}
+.kpi{border:2.5px solid var(--ink);border-radius:20px;padding:17px;background:var(--cream)}.kpi b{font-family:"Baloo 2";font-size:29px;display:block}.kpi span{font-size:13.5px;color:var(--mut)}
+.bars{display:flex;align-items:flex-end;gap:11px;height:145px;margin:8px 0 36px}.bars i{flex:1;background:linear-gradient(var(--yellow),var(--red));border:2.5px solid var(--ink);border-radius:12px 12px 0 0;position:relative}.bars i::after{content:attr(data-d);position:absolute;bottom:-26px;left:0;right:0;text-align:center;font-size:12.5px;font-weight:800;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:12px 8px;border-bottom:2px dashed #0002;text-align:left}
+.st{font-weight:900;font-size:12.5px;padding:5px 11px;border-radius:99px;border:2px solid var(--ink)}.st.ok{background:#b7e33c}.st.go{background:var(--yellow)}.st.new{background:#ffd6d2}
+.tag{display:inline-block;background:var(--ink);color:var(--yellow);font-weight:900;font-size:12.5px;padding:6px 13px;border-radius:99px}
+.paws{display:flex;gap:10px;margin:20px 0;flex-wrap:wrap}
+.paw{width:52px;height:52px;border:3px dashed #0003;border-radius:50%;display:grid;place-items:center;background:#fff;transition:.25s}
+.paw svg{width:27px;height:27px;fill:#0003}.paw.on{background:var(--yellow);border:3px solid var(--ink);transform:rotate(-8deg) scale(1.07)}.paw.on svg{fill:var(--red)}
+footer{background:var(--ink);color:#f3e7d7;padding:52px 5vw;display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,90px);background:var(--ink);color:#fff;padding:15px 23px;border-radius:99px;font-weight:900;transition:.35s;z-index:60;border:3px solid var(--yellow)}.toast.show{transform:translate(-50%,0)}
+@media(max-width:920px){.hero,.split,.shop{grid-template-columns:1fr}.catalog{grid-template-columns:1fr 1fr}.top nav{display:none}.collage .mini{left:8px}.cart{position:static}.kpis{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.catalog{grid-template-columns:1fr}.collage .main{height:400px}}
 </style></head><body>
-<header><div style="font-size:52px">🐶</div><span class="badge">Protótipo Orbit · Site com serviços + WhatsApp</span><h1>CãoPanheiros Pet Shop</h1><p class="sub">Jandira · R. Nicolau Maevsky 396<br> · WhatsApp 11 99158-0245</p></header>
-<nav><button class="on" onclick="tab('cliente',this)">Cliente</button><button onclick="tab('dono',this)">Dono</button><button onclick="tab('whats',this)">WhatsApp</button><button onclick="tab('dash',this)">Dashboard</button></nav>
-<main>
-<section id="cliente"><div class="card"><h2>Ver serviços / pedir</h2><div class="grid" id="svcs"></div>
-<input id="nome" placeholder="Seu nome"><input id="tel" placeholder="Seu WhatsApp">
-<select id="quando"><option>Hoje</option><option>Amanhã de manhã</option><option>Amanhã à tarde</option><option>Sábado</option></select>
-<textarea id="obs" placeholder="Detalhe do pedido (ex.: modelo, bairro, objetivo)"></textarea>
-<button class="cta" onclick="enviar()">Enviar pedido →</button><p id="ok"></p></div>
-<div class="card"><h3>⭐ Fidelidade</h3><div id="stamps"></div><small>Selinho a cada atendimento confirmado. Benefício definido pela casa (exemplo na demo).</small></div></section>
-<section id="dono" hidden><div class="card"><h2>Painel do dono — fila de hoje</h2><div id="fila"></div></div></section>
-<section id="whats" hidden><div class="card chat"><h2>💬 WhatsApp automático</h2><div id="chat"></div><button onclick="responder()">Cliente responde: “Confirmado!”</button></div></section>
-<section id="dash" hidden><div class="card"><h2>Dashboard da semana <small>(números fictícios da demo)</small></h2><div class="kpi"><div><b id="k1">23</b>pedidos</div><div><b>87%</b>confirmados</div><div><b>9</b>retornos lembrados</div></div><p>Fluxo: cliente pede pelo link → cai organizado aqui → confirmação e lembrete no WhatsApp → retorno programado, sem conversa solta.</p></div></section>
-<p style="text-align:center"><small>Protótipo demonstrativo feito pela Orbit para CãoPanheiros Pet Shop. Nenhuma mensagem real é enviada.</small></p>
-</main><script>
-const SVCS=["Banho e tosa", "Ração", "Acessórios", "Brinquedos"];let sel=SVCS[0],stamps=3;
-let fila=[{n:"Maria (demo)",s:SVCS[0],st:"Novo"},{n:"Carlos (demo)",s:SVCS[1]||SVCS[0],st:"Confirmado"}];
-function tab(id,b){document.querySelectorAll('section').forEach(s=>s.hidden=s.id!=id);document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on')}
-function drawSvcs(){svcs.innerHTML=SVCS.map(s=>`<div class="svc ${s==sel?'sel':''}" onclick="sel='${s}';drawSvcs()">${s}</div>`).join('')}
-function drawFila(){filaEl=document.getElementById('fila');filaEl.innerHTML=fila.map((f,i)=>`<div class="row"><span><b>${f.n}</b><br>${f.s} · ${f.st}</span><button onclick="avancar(${i})">Avançar →</button></div>`).join('')||'Fila vazia'}
-function avancar(i){const ordem=["Novo","Confirmado","Em atendimento","Concluído"];let j=ordem.indexOf(fila[i].st);if(j<3)fila[i].st=ordem[j+1];if(fila[i].st=="Concluído"){stamps=Math.min(8,stamps+1);drawStamps()}drawFila()}
-function drawStamps(){stampsEl=document.getElementById('stamps');stampsEl.innerHTML=Array.from({length:8},(_,i)=>`<span class="stamp ${i<stamps?'full':''}">${i<stamps?'★':i+1}</span>`).join('')}
-function enviar(){let n=nome.value||"Cliente";fila.unshift({n,s:sel+" · "+quando.value,st:"Novo"});drawFila();document.getElementById('k1').textContent=+document.getElementById('k1').textContent+1;
-chat.innerHTML=`<div class="msg">Oi, ${n}! Aqui é da CãoPanheiros Pet Shop 👋 Recebemos seu pedido: <b>${sel}</b> (${quando.value}). Já confirmamos por aqui e te lembramos antes, tá?</div>`;
-ok.textContent="✅ Pedido enviado! Veja nas abas Dono e WhatsApp como ele chega organizado."}
-function responder(){chat.innerHTML+=`<div class="msg me">Confirmado! 👍</div><div class="msg">Perfeito! Te esperamos. Qualquer mudança é só chamar aqui.</div>`;if(fila[0]){fila[0].st="Confirmado";drawFila()}}
-drawSvcs();drawFila();drawStamps();
-chat.innerHTML=`<div class="msg">Oi! Aqui é da CãoPanheiros Pet Shop. Seu horário está chegando — confirma pra gente? Responda <b>SIM</b> 👍</div>`;
+<header class="top"><div class="bone">Cão<b>Panheiros</b> PET SHOP</div>
+<nav><a href="#catalogo">Catálogo</a><a href="#servicos">Serviços</a><a href="#clube">Clube</a><a href="#dono">Painel do dono</a></nav>
+<button class="cartbtn" onclick="document.getElementById('pedido').scrollIntoView({behavior:'smooth'})">Meu pedido · <span id="cartCount">0</span></button></header>
+
+<div class="hero">
+ <div><span class="pilltag">Jardim Sol Nascente · Jandira</span>
+ <h1>O carinho que seu <span class="r">aumiguinho</span> <span class="u">merece.</span></h1>
+ <p class="lead">Estética animal, banho e tosa com foto temática, Táxi Dog na região e uma lojinha completa. Monte o pedido aqui e finalize no WhatsApp — sem fila, sem espera.</p>
+ <div class="ctas"><a class="btn btn-red" href="#catalogo">Ver catálogo</a><a class="btn btn-wht" href="https://wa.me/5511991580245?text=Oi!%20Quero%20agendar%20um%20hor%C3%A1rio%20pro%20meu%20pet" target="_blank" rel="noopener">Agendar no WhatsApp</a></div>
+ <div class="info">
+  <div><b>Rua Nicolau Maevsky, 396</b>Jardim Sol Nascente · Jandira/SP</div>
+  <div><b>Seg a sex · 9h às 18h</b>Sábado · 9h às 16h</div>
+  <div><b>@caopanheirospetshop</b>472 posts de fofura</div>
+ </div></div>
+ <div class="collage">
+  <img class="main" src="https://images.pexels.com/photos/19145874/pexels-photo-19145874.jpeg?auto=compress&cs=tinysrgb&w=1300" alt="Poodle em salão de estética animal (foto ilustrativa)">
+  <img class="mini" src="https://images.pexels.com/photos/8343344/pexels-photo-8343344.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Border collie na banheira (foto ilustrativa)">
+  <div class="sticker">Táxi Dog na região</div><span class="cap">Fotos ilustrativas · Pexels</span>
+ </div>
+</div>
+
+<div class="ribbon"><span>Banho &amp; tosa</span><span>Estética animal</span><span>Foto temática</span><span>Táxi Dog</span><span>Ração e acessórios</span></div>
+
+<section id="catalogo"><span class="pilltag">O foco · Catálogo + pedido no WhatsApp</span>
+<h2 class="sec-h">Monte o pedido do seu pet</h2>
+<p class="sec-p">Serviços e produtos com preço na tela. Adicione, ajuste as quantidades e envie: o pedido chega prontinho no WhatsApp da loja, 11 99158-0245.</p>
+<div class="shop"><div>
+ <div class="filters" id="filters">
+  <button class="fbtn on" data-f="all">Tudo</button><button class="fbtn" data-f="banho">Banho &amp; tosa</button>
+  <button class="fbtn" data-f="loja">Lojinha</button><button class="fbtn" data-f="extra">Extras</button></div>
+ <div class="catalog" id="catalog" style="grid-template-columns:repeat(2,1fr)"></div>
+ <p style="color:var(--mut);font-size:13.5px">Preços de demonstração do protótipo. Fotos ilustrativas do segmento (Pexels); na versão final, fotos reais da loja e dos aumiguinhos.</p>
+</div>
+<aside class="cart" id="pedido"><h3>Meu pedido</h3><small style="color:var(--mut)">Finaliza no WhatsApp da loja</small>
+ <div id="cartLines"><div class="empty">Nenhum item ainda.<br>Adicione um banho, uma ração… seu pet agradece.</div></div>
+ <div class="total"><span>Total</span><span id="cartTotal">R$ 0,00</span></div>
+ <label for="owner">Seu nome</label><input id="owner" placeholder="Ex.: Juliana">
+ <label for="pet">Nome do pet</label><input id="pet" placeholder="Ex.: Dexter">
+ <label for="delivery">Como quer receber?</label>
+ <select id="delivery"><option>Retirar na loja</option><option>Táxi Dog (buscar e levar)</option><option>Entrega na região</option></select>
+ <button class="btn btn-red" id="sendOrder" style="width:100%">Enviar pedido no WhatsApp</button>
+ <p style="font-size:13px;color:var(--mut);line-height:1.55">Ao enviar, a conversa simulada abaixo mostra exatamente a mensagem que a loja receberia.</p>
+</aside></div></section>
+
+<section id="servicos"><span class="pilltag">Do Instagram pra sua tela</span>
+<h2 class="sec-h">Estética com cenário, do jeitinho deles</h2>
+<p class="sec-p">Quem acompanha o @caopanheirospetshop conhece: cada banho pode terminar em foto temática — Natal, Halloween, Copa… O site transforma esse carinho em pedido fácil.</p>
+<div class="catalog" style="grid-template-columns:repeat(3,1fr);margin-top:34px">
+ <article class="item"><img src="https://images.pexels.com/photos/6816866/pexels-photo-6816866.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Tosadora aparando pelo de yorkshire (foto ilustrativa)"><div class="bd"><span class="cat">Estética animal</span><h3>Banho &amp; tosa caprichados</h3><p>Tosa na tesoura ou na máquina, hidratação e acabamento pra sair desfilando pelo Sol Nascente.</p></div></article>
+ <article class="item"><img src="https://images.pexels.com/photos/6816854/pexels-photo-6816854.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Profissional cortando pelo de cachorro (foto ilustrativa)"><div class="bd"><span class="cat">Foto temática</span><h3>Cenário da estação</h3><p>Foto do pet prontinho no cenário temático da época, igual às que a loja posta no Instagram.</p></div></article>
+ <article class="item"><img src="https://images.pexels.com/photos/4432261/pexels-photo-4432261.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Itens de banho pet sobre madeira (foto ilustrativa)"><div class="bd"><span class="cat">Táxi Dog</span><h3>Buscamos e levamos</h3><p>Sem tempo de trazer? O Táxi Dog busca seu aumiguinho na região e devolve cheiroso.</p></div></article>
+</div></section>
+
+<section><div class="split">
+ <div><span class="pilltag">WhatsApp simulado</span><h2 class="sec-h">É assim que o pedido chega</h2>
+ <p class="sec-p">Nada de cliente digitando item por item. O site monta a mensagem completa — itens, total, pet e forma de entrega — e a loja só confirma o horário.</p>
+ <div id="clube" style="margin-top:36px"><h3 style="font-size:27px;margin:0">Clube CãoPanheiros</h3>
+ <p class="sec-p">A cada banho, uma patinha. Com 8 patinhas, o próximo banho sai com 50% de desconto. Toque para simular:</p>
+ <div class="paws" id="paws"></div>
+ <button class="btn btn-yel" id="addPaw">Registrar banho</button>
+ <p id="pawMsg" style="font-weight:800"></p></div></div>
+ <div class="phone"><div class="hd"><span class="avatar">C</span><span>CãoPanheiros Pet Shop<br><small style="opacity:.7;font-weight:400">online · Rua Nicolau Maevsky, 396</small></span></div>
+ <div class="chat" id="chat">
+  <div class="bub">Oi! Aqui é da <b>CãoPanheiros</b>. O Dexter saiu do banho prontinho pra foto temática de hoje.<small>hoje</small></div>
+  <div class="bub me">Ele ficou lindo! Semana que vem quero de novo.<small>hoje ✓✓</small></div>
+  <div class="bub">Combinado! É só montar o pedido no site ou chamar aqui que a gente reserva o horário.<small>hoje</small></div>
+ </div></div>
+</div></section>
+
+<section id="dono"><span class="tag">Painel do dono · dados fictícios de demonstração</span>
+<h2 class="sec-h">Pedidos do dia, sem bagunça</h2>
+<p class="sec-p">Tudo que entrou pelo site e pelo WhatsApp num lugar só: o que preparar, quem buscar de Táxi Dog e quanto entrou na semana.</p>
+<div class="panel" style="margin-top:32px">
+ <div class="kpis"><div class="kpi"><b>17</b><span>pedidos hoje</span></div><div class="kpi"><b>9</b><span>banhos agendados</span></div><div class="kpi"><b>4</b><span>corridas de Táxi Dog</span></div><div class="kpi"><b>R$ 2.840</b><span>semana (fictício)</span></div></div>
+ <b>Pedidos por dia (semana fictícia)</b>
+ <div class="bars"><i data-d="seg" style="height:42%"></i><i data-d="ter" style="height:55%"></i><i data-d="qua" style="height:50%"></i><i data-d="qui" style="height:68%"></i><i data-d="sex" style="height:86%"></i><i data-d="sáb" style="height:100%"></i></div>
+ <table><tr><th>Pedido</th><th>Pet</th><th>Itens</th><th>Status</th></tr>
+ <tr><td>#1042 · site</td><td>Dexter</td><td>Banho + foto temática</td><td><span class="st new">novo</span></td></tr>
+ <tr><td>#1041 · WhatsApp</td><td>Nico</td><td>Banho + tosa · Táxi Dog</td><td><span class="st go">buscar 14h</span></td></tr>
+ <tr><td>#1040 · site</td><td>Olaf</td><td>Ração 3kg + petisco</td><td><span class="st ok">pronto p/ retirar</span></td></tr>
+ <tr><td>#1039 · balcão</td><td>Karuso</td><td>Banho + hidratação</td><td><span class="st ok">entregue</span></td></tr></table>
+</div></section>
+
+<footer><div><div class="bone">Cão<b>Panheiros</b></div><p>O carinho e cuidado que o seu pet merece.</p></div>
+<div><b>Onde estamos</b><p>Rua Nicolau Maevsky, 396<br>Jardim Sol Nascente · Jandira/SP<br>Seg a sex 9h–18h · Sáb 9h–16h</p></div>
+<div><b>Chama no WhatsApp</b><p>11 99158-0245<br>@caopanheirospetshop</p></div>
+<div><b>Protótipo Orbit</b><p>Demonstração interativa.<br>Preços e painel são fictícios.</p></div></footer>
+<div class="toast" id="toast"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const PX=id=>`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=900`;
+const items=[
+ {id:1,cat:'banho',name:'Banho completo',desc:'Banho, secagem, escovação, corte de unhas e perfume.',price:55,img:19145874},
+ {id:2,cat:'banho',name:'Banho + tosa',desc:'Banho completo com tosa na tesoura ou máquina.',price:85,img:6816866},
+ {id:3,cat:'banho',name:'Hidratação de pelagem',desc:'Tratamento pra pelo macio, brilhante e sem nó.',price:35,img:6816854},
+ {id:4,cat:'extra',name:'Foto temática',desc:'Foto do pet no cenário da estação, igual ao Instagram.',price:20,img:8343344},
+ {id:5,cat:'extra',name:'Táxi Dog',desc:'Buscamos e levamos seu pet na região de Jandira.',price:25,img:4432261},
+ {id:6,cat:'loja',name:'Ração premium 3kg',desc:'Ração balanceada pra cães adultos de pequeno porte.',price:119.9,img:6130994},
+ {id:7,cat:'loja',name:'Kit petiscos naturais',desc:'Petiscos saudáveis pra recompensar depois do banho.',price:24.9,img:1108099},
+ {id:8,cat:'loja',name:'Coleira + guia',desc:'Conjunto colorido e resistente, vários tamanhos.',price:39.9,img:1805164},
+];
+const cart=new Map();let filter='all';
+const money=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000)}
+function renderCatalog(){
+ $('#catalog').innerHTML=items.filter(i=>filter==='all'||i.cat===filter).map(i=>`
+ <article class="item"><img src="${PX(i.img)}" alt="${i.name} (foto ilustrativa)"><div class="bd">
+ <span class="cat">${{banho:'Banho & tosa',loja:'Lojinha',extra:'Extra'}[i.cat]}</span><h3>${i.name}</h3><p>${i.desc}</p>
+ <div class="row"><span class="price">${money(i.price)}</span><button class="add" onclick="addItem(${i.id})">Adicionar +</button></div></div></article>`).join('');
+}
+window.addItem=id=>{cart.set(id,(cart.get(id)||0)+1);renderCart();toast(items.find(i=>i.id===id).name+' adicionado ao pedido.')};
+window.chQty=(id,d)=>{const q=(cart.get(id)||0)+d;if(q<=0)cart.delete(id);else cart.set(id,q);renderCart()};
+function totals(){let n=0,t=0;cart.forEach((q,id)=>{n+=q;t+=q*items.find(i=>i.id===id).price});return{n,t}}
+function renderCart(){
+ const{n,t}=totals();$('#cartCount').textContent=n;$('#cartTotal').textContent=money(t);
+ $('#cartLines').innerHTML=n?[...cart].map(([id,q])=>{const i=items.find(x=>x.id===id);return`
+ <div class="cline"><span><b>${i.name}</b><br><small style="color:var(--mut)">${money(i.price)} cada</small></span>
+ <span class="qty"><button onclick="chQty(${id},-1)">−</button><b>${q}</b><button onclick="chQty(${id},1)">+</button></span>
+ <b>${money(i.price*q)}</b></div>`}).join('')
+ :'<div class="empty">Nenhum item ainda.<br>Adicione um banho, uma ração… seu pet agradece.</div>';
+}
+$('#filters').onclick=e=>{if(!e.target.dataset.f)return;$$('#filters .fbtn').forEach(b=>b.classList.remove('on'));e.target.classList.add('on');filter=e.target.dataset.f;renderCatalog()};
+$('#sendOrder').onclick=()=>{
+ const{n,t}=totals();if(!n){toast('Adicione pelo menos um item ao pedido.');return}
+ const owner=$('#owner').value.trim()||'Cliente',pet=$('#pet').value.trim()||'meu pet',del=$('#delivery').value;
+ const lines=[...cart].map(([id,q])=>{const i=items.find(x=>x.id===id);return `• ${q}x ${i.name} — ${money(i.price*q)}`}).join('\n');
+ const msg=`Oi, CãoPanheiros! Sou ${owner} e quero fazer um pedido pro ${pet}:\n${lines}\nTotal: ${money(t)}\nEntrega: ${del}\nPode confirmar o horário?`;
+ const bub=document.createElement('div');bub.className='bub me';bub.textContent=msg;
+ const small=document.createElement('small');small.textContent='agora ✓✓';bub.appendChild(small);
+ $('#chat').appendChild(bub);
+ const reply=document.createElement('div');reply.className='bub';
+ reply.innerHTML=`Recebido, ${owner}! Pedido do <b>${pet}</b> anotado (${money(t)}). Já confirmo o melhor horário por aqui.<small>resposta simulada</small>`;
+ setTimeout(()=>{ $('#chat').appendChild(reply);reply.scrollIntoView({behavior:'smooth',block:'center'}) },700);
+ bub.scrollIntoView({behavior:'smooth',block:'center'});
+ toast('Pedido montado. No site real, abriria o WhatsApp 11 99158-0245.');
+};
+let paws=5;const pawSVG='<svg viewBox="0 0 24 24"><circle cx="5" cy="9" r="2.2"/><circle cx="9.5" cy="5.5" r="2.4"/><circle cx="14.5" cy="5.5" r="2.4"/><circle cx="19" cy="9" r="2.2"/><path d="M12 11c3.4 0 6 2.7 6 5.4 0 2-1.6 3.1-3.6 2.6-1.5-.4-3.3-.4-4.8 0C7.6 19.5 6 18.4 6 16.4 6 13.7 8.6 11 12 11z"/></svg>';
+function renderPaws(){$('#paws').innerHTML=Array.from({length:8},(_,i)=>`<div class="paw ${i<paws?'on':''}">${pawSVG}</div>`).join('');
+ $('#pawMsg').textContent=paws>=8?'Cartão completo: próximo banho com 50% de desconto!':`${paws} de 8 patinhas — faltam ${8-paws} banhos pro desconto.`}
+$('#addPaw').onclick=()=>{if(paws>=8){paws=0;toast('Desconto resgatado. Novo cartão iniciado.')}else{paws++;toast(paws===8?'Oitava patinha: 50% de desconto liberado!':'Patinha registrada no clube.')}renderPaws()};
+renderCatalog();renderCart();renderPaws();
 </script></body></html>
